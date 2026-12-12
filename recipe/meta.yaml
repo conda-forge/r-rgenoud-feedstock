@@ -3,7 +3,7 @@
 
 package:
   name: r-rgenoud
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c69de33e05a73f6092f681e8ef6eb615db773a3b6012343356c0d3edf73cee8a
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
